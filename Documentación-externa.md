@@ -1,0 +1,1 @@
+Documentación externa sobre la práctica
