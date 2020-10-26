@@ -8,7 +8,9 @@
 * **[Inicio](https://github.com/Oleg37/llamadas-entrantes/wiki/Inicio)**
 * **[Documentación](https://github.com/Oleg37/llamadas-entrantes/wiki/Documentaci%C3%B3n)**
 * **[Evaluación y criterios](https://github.com/Oleg37/llamadas-entrantes/wiki/Evaluaci%C3%B3n-y-Criterios)**
+* **[Plantilla README.md](https://github.com/Oleg37/llamadas-entrantes/blob/main/README.md)**
 
-Otros recursos de interés:
+# Recursos externos
 * [Documentación externa](https://github.com/Oleg37/llamadas-entrantes/wiki/Documentaci%C3%B3n-externa)
-* [Plantilla README.md](https://github.com/Oleg37/llamadas-entrantes/blob/main/README.md)
+
+# Notas de Versiones
